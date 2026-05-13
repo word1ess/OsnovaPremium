@@ -1,0 +1,584 @@
+<!-- Сообщаем браузеру как стоит обрабатывать эту страницу -->
+<!DOCTYPE html>
+<!-- Оболочка документа, указываем язык содержимого -->
+<html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="img/svgicons/logo-small.svg">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script defer src="js/app.min.js"></script>
+    <title>Главная</title>
+</head>
+
+    <body>
+        <div class="wrapper">
+            <header class="header">
+    <div class="container">
+        <nav class="header__top">
+            <div>
+                <a class="header__logo" href="/">
+                    <img src="img/svgicons/logo.svg" alt="«Основа» многопрофильная клиника">
+                </a>
+                <button class="header__burger">
+                    <div class="circle">
+                        <span></span>
+                    </div>
+                    <p>Меню</p>
+                </button>
+            </div>
+            <div class="header__address">
+                <svg>
+                    <use xlink:href="#geo"></use>
+                </svg>
+                СПб, Дунайский пр, д. 7 корпус 3
+            </div>
+            <div>
+                <a class="header__phone" href="tel:+7 (812) 765 65 08">
+                    <svg>
+                        <use xlink:href="#phone"></use>
+                    </svg>
+                    +7 (812) 765 65 08
+                </a>
+                <div class="header__search">
+                    <button class="header__search-open" aria-label="Поиск по сайту">
+                        <svg>
+                            <use xlink:href="#search"></use>
+                        </svg>
+                    </button>
+                    <form class="header__search-form" action="search" method="get">
+                        <input placeholder="Поиск по сайту" type="text" name="query">
+                        <button type="submit" aria-label="Найти">
+                            <svg>
+                                <use xlink:href="#search"></use>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <a href="#" class="header__lk" aria-label="Войти/Зарегистрироваться">
+                    <svg>
+                        <use xlink:href="#lk"></use>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </div>
+    <nav class="header__links">
+        <div class="container">
+            <a href="#">Отделения</a>
+            <a href="#">Врачи</a>
+            <a href="#">Программы</a>
+            <a href="#">Акции</a>
+            <a href="#">Услуги и цены</a>
+            <a href="#">Вызов на дом</a>
+        </div>
+    </nav>
+</header>
+<nav class="header-menu">
+    <div class="header-menu__row">
+        <aside class="header-menu__aside">
+            <div class="search">
+                <img src="img/svgicons/search-grey.svg" alt="">
+                <input name="search" type="text" placeholder="Поиск по сайту">
+            </div>
+            <a href="#" class="_has-child">
+                Отделения
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#" class="_has-child">
+                Врачи
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Программы
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Акции
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Услуги и цены
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Вызов на дом
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                О клинике
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Для пациента
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <a href="#">
+                Контакты
+                <img src="img/svgicons/arrow-hover.svg" alt="">
+            </a>
+            <div class="socials">
+                <a href="#" class="button">
+                    <img src="img/svgicons/whatsapp.svg" alt="">
+                </a>
+                <a href="#" class="button">
+                    <img src="img/svgicons/tg.svg" alt="">
+                </a>
+                <a href="#" class="button">
+                    <img src="img/svgicons/max.svg" alt="">
+                </a>
+            </div>
+        </aside>
+        <nav class="header-menu__block-links">
+            <div data-label="Отделения" class="header-menu__block-link">
+                <a href="#">Аллергология</a>
+                <a href="#">Педиатрия</a>
+                <a href="#">Вакцинация</a>
+                <a href="#">Ревматология</a>
+                <a href="#">Гастроэнтерология</a>
+                <a href="#">Терапия</a>
+                <a href="#">Гинекология</a>
+                <a href="#">УЗИ</a>
+                <a href="#">Дерматология</a>
+                <a href="#">Лабораторные исследования</a>
+                <a href="#">Неврология</a>
+                <a href="#">Ортопедия</a>
+                <a href="#">Остеопатия</a>
+                <a href="#">Отоларингология</a>
+            </div>
+            <div data-label="Врачи" class="header-menu__block-link">
+                <a href="#">О клинике</a>
+                <a href="#">Отзывы пациентов</a>
+                <a href="#">Новости</a>
+                <a href="#">Лицензии</a>
+                <a href="#">Блог</a>
+                <a href="#">Контакты</a>
+            </div>
+        </nav>
+        <button class="header-menu__close">
+            <img src="img/svgicons/close.svg" alt="">
+            <img src="img/svgicons/close-mobile.svg" alt="">
+        </button>
+    </div>
+</nav>
+<svg display="none">
+    <symbol
+        id="lk"
+        width="16"
+        height="17"
+        viewBox="0 0 16 17"
+    >
+        <g>
+            <path d="M0.646182 13.5859C2.29032 11.41 4.88013 10 7.79773 10C10.7153 10 13.3051 11.41 14.9493 13.5859C14.9567 13.5958 14.9642 13.6056 14.9717 13.6155C15.113 13.8025 15.2646 14.0029 15.3729 14.1963C15.504 14.4304 15.6012 14.7012 15.5952 15.0305C15.5904 15.2952 15.5101 15.543 15.4127 15.7387C15.3154 15.9343 15.166 16.1477 14.9577 16.3112C14.6799 16.5291 14.3775 16.6063 14.1089 16.6385C13.8732 16.6668 13.5938 16.6667 13.313 16.6667C13.3003 16.6667 13.2877 16.6667 13.275 16.6667H2.32042C2.30777 16.6667 2.29511 16.6667 2.28245 16.6667C2.00162 16.6667 1.7223 16.6668 1.4866 16.6385C1.21794 16.6063 0.915517 16.5291 0.637747 16.3112C0.42946 16.1477 0.280104 15.9343 0.182707 15.7387C0.0853107 15.543 0.00510649 15.2952 0.00026535 15.0305C-0.00575715 14.7012 0.0914165 14.4304 0.222529 14.1963C0.330851 14.0029 0.482429 13.8025 0.623794 13.6155C0.631288 13.6056 0.638753 13.5958 0.646182 13.5859Z"/>
+            <path d="M3.2144 4.58333C3.2144 2.05203 5.26642 0 7.79773 0C10.329 0 12.3811 2.05203 12.3811 4.58333C12.3811 7.11464 10.329 9.16667 7.79773 9.16667C5.26642 9.16667 3.2144 7.11464 3.2144 4.58333Z"/>
+        </g>
+    </symbol>
+</svg>
+<svg display="none">
+    <symbol
+        id="search"
+        width="18px"
+        height="18px"
+        viewBox="0 0 18 18"
+    >
+        <g>
+            <path d="M7.5 0C11.6421 0 15 3.35786 15 7.5C15 9.11967 14.4843 10.6178 13.6113 11.8438L17.1338 15.3662C17.6219 15.8544 17.6219 16.6456 17.1338 17.1338C16.6456 17.6219 15.8544 17.6219 15.3662 17.1338L11.8438 13.6113C10.6178 14.4843 9.11967 15 7.5 15C3.35786 15 0 11.6421 0 7.5C0 3.35786 3.35786 0 7.5 0ZM7.5 2.5C4.73858 2.5 2.5 4.73858 2.5 7.5C2.5 10.2614 4.73858 12.5 7.5 12.5C10.2614 12.5 12.5 10.2614 12.5 7.5C12.5 4.73858 10.2614 2.5 7.5 2.5Z"/>
+        </g>
+    </symbol>
+</svg>
+<svg display="none">
+    <symbol id="phone" viewBox="0 0 23 23">
+        <g>
+            <path d="M12.1385 4.80859C12.2442 4.26653 12.7694 3.91284 13.3115 4.01859C14.4835 4.24727 15.5607 4.8205 16.4051 5.66492C17.2496 6.50933 17.8228 7.58651 18.0515 8.75859C18.1572 9.30066 17.8035 9.82582 17.2615 9.93158C16.7194 10.0373 16.1942 9.68365 16.0885 9.14158C15.936 8.36019 15.5539 7.64207 14.9909 7.07913C14.428 6.51619 13.7099 6.13403 12.9285 5.98158C12.3864 5.87582 12.0327 5.35066 12.1385 4.80859Z"/>
+            <path d="M12.1261 0.889675C12.1871 0.340767 12.6815 -0.054777 13.2304 0.00620235C15.4851 0.256687 17.5877 1.2664 19.1929 2.86954C20.798 4.47269 21.8104 6.57399 22.0637 8.82842C22.1254 9.37725 21.7305 9.87216 21.1816 9.93383C20.6328 9.9955 20.1379 9.60058 20.0762 9.05175C19.8736 7.2482 19.0637 5.56717 17.7796 4.28465C16.4954 3.00213 14.8134 2.19436 13.0096 1.99397C12.4607 1.93299 12.0651 1.43858 12.1261 0.889675Z"/>
+            <path d="M5.40787 16.7522C2.97396 14.3183 1.20414 11.2874 0.26355 7.97814C0.116042 7.45912 0.00165632 7.05665 1.27608e-05 6.50476C-0.00186497 5.87399 0.203643 5.08375 0.512573 4.5338C1.04385 3.58803 2.18462 2.37598 3.16994 1.87761C4.02128 1.447 5.02668 1.447 5.87802 1.87761C6.71368 2.30028 7.67224 3.27868 8.18116 4.06143C8.82765 5.05577 8.82765 6.33764 8.18116 7.33197C8.00792 7.59842 7.76099 7.84493 7.47433 8.13111C7.38507 8.22022 7.28682 8.28461 7.35207 8.4205C7.99989 9.76978 8.88338 11.0354 10.0041 12.156C11.1247 13.2767 12.3903 14.1602 13.7396 14.808C13.8793 14.8751 13.9366 14.7784 14.029 14.6858C14.3152 14.3991 14.5617 14.1522 14.8281 13.9789C15.8225 13.3325 17.1043 13.3325 18.0987 13.9789C18.8814 14.4879 19.8598 15.4464 20.2825 16.2821C20.7131 17.1334 20.7131 18.1388 20.2825 18.9902C19.7879 19.9681 18.5857 21.1086 17.6263 21.6475C17.0764 21.9565 16.2861 22.162 15.6554 22.1601C15.1035 22.1585 14.701 22.0441 14.182 21.8966C10.8728 20.9561 7.84175 19.1861 5.40787 16.7522Z"/>
+        </g>
+    </symbol>
+</svg>
+<svg display="none">
+    <symbol
+        id="geo"
+        width="15px"
+        height="19px"
+        viewBox="0 0 15 19"
+    >
+        <g>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M0 7.5C0 3.35786 3.35786 0 7.5 0C11.6421 0 15 3.35786 15 7.5C15 10.0992 13.5468 11.9712 12.0595 13.5204C11.7006 13.8941 11.3304 14.2582 10.9726 14.6101L10.9261 14.6558C10.5506 15.0251 10.1895 15.3813 9.84929 15.7398C9.16541 16.4605 8.60701 17.1494 8.24536 17.8727C8.1042 18.155 7.81564 18.3333 7.5 18.3333C7.18436 18.3333 6.8958 18.155 6.75464 17.8727C6.39299 17.1494 5.83459 16.4605 5.15071 15.7398C4.81051 15.3813 4.44936 15.0251 4.07385 14.6558L4.02733 14.61C3.66952 14.2581 3.29942 13.8941 2.94054 13.5204C1.45322 11.9712 0 10.0992 0 7.5ZM10 7.08333C10 8.46405 8.88071 9.58333 7.5 9.58333C6.11929 9.58333 5 8.46405 5 7.08333C5 5.70262 6.11929 4.58333 7.5 4.58333C8.88071 4.58333 10 5.70262 10 7.08333Z"/>
+        </g>
+    </symbol>
+</svg>
+
+            <main class="content">
+                <section class="intro intro-swiper">
+                    <img src="img/index/intro/bg.png" alt="">
+                    <div class="container">
+                        <div class="swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <h1>
+                                        Зимняя
+                                        <br>
+                                        вакцинация
+                                        <br>
+                                        <span>для всей семьи</span>
+                                    </h1>
+                                    <p>Современная медицина для всей семьи</p>
+                                    <button class="button">Записать к врачу</button>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="h1">
+                                        Зимняя
+                                        <br>
+                                        вакцинация
+                                        <br>
+                                        <span>для всей семьи</span>
+                                    </div>
+                                    <p>Современная медицина для всей семьи</p>
+                                    <button class="button">Записать к врачу</button>
+                                </div>
+                            </div>
+                            <div class="swiper-btns">
+                                <button class="swiper-button-prev"></button>
+                                <button class="swiper-button-next"></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="section services grey-bg">
+                    <div class="container">
+                        <header class="block-header">
+                            <h2>Заботимся о самом важном</h2>
+                        </header>
+                        <div class="services__row">
+                            <a href="#" class="services__item horizontal">
+                                <img src="img/index/services/1.png" alt="">
+                                <p>Педиатрия</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/2.png" alt="">
+                                <p>Терапия</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/3.png" alt="">
+                                <p>Офтальмалогия</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item vertical">
+                                <img src="img/index/services/4.png" alt="">
+                                <p>
+                                    Травмапункт
+                                    <span>24 часа</span>
+                                </p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/5.png" alt="">
+                                <p>Дерматология</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/6.png" alt="">
+                                <p>Центр хирургии</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/7.png" alt="">
+                                <p>Круглосуточный стационар</p>
+                                <div class="services__plus"></div>
+                            </a>
+                            <a href="#" class="services__item">
+                                <img src="img/index/services/8.png" alt="">
+                                <p>Выезд на дом</p>
+                                <div class="services__plus"></div>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="section doctors">
+                    <div class="container">
+                        <header class="block-header flex">
+                            <div>
+                                <h2>
+                                    Опытные врачи, главный залог
+                                    <br>
+                                    вашего здоровья
+                                </h2>
+                                <p>
+                                    Более 40 специалистов разных направлений медицины. Наш опыт заботы о
+                                    <br>
+                                    клиентах основан на многолетней практике и стремлении сделать жизнь наших
+                                    <br>
+                                    пациентов более полноценной
+                                </p>
+                            </div>
+                            <a href="#" class="button">
+                                Записаться к врачу
+                                <img src="img/svgicons/btn-arrow.svg" alt="">
+                            </a>
+                        </header>
+                    </div>
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/doctors/1.png" alt="">
+                                <h3>Чернухова Оксана Дмитриевна</h3>
+                                <p>Акушер-гинеколог, онколог</p>
+                                <p>Стаж работы: 12 лет</p>
+                            </div>
+                        </div>
+                        <div class="swiper-btns">
+                            <button class="swiper-button-prev"></button>
+                            <button class="swiper-button-next"></button>
+                        </div>
+                    </div>
+                </section>
+                <section class="section info">
+                    <div class="container">
+                        <header class="block-header">
+                            <h2>
+                                Многопрофильная клиника
+                                <br>
+                                в Санкт-Петербурге
+                            </h2>
+                        </header>
+                        <div class="info__row">
+                            <img src="img/index/info/bg.png" alt="">
+                            <div class="info__text">
+                                <p>Работа ПитерКлиники основана на принципах доказательной медицины, высокой квалификации и большом опыте наших врачей. Мы оказываем платную медицинскую помощь по 14 направлениям ежедневно, включая выходные и праздничные дни.</p>
+                                <p>Мы выстраиваем взаимодествие пациента с доктором на прозрачном и доверительном отношении. Наши сотрудники всегда открыты к общению: подробно расскажут о состоянии здоровья, ответят на волнующие вопросы, назначат эффективное лечение.</p>
+                                <div class="info__numbers">
+                                    <div>
+                                        <p>40+</p>
+                                        <p>специалитов в клинике</p>
+                                    </div>
+                                    <div>
+                                        <p>1000+</p>
+                                        <p>
+                                            пациентов в месяц
+                                            <br>
+                                            обращается в нашу
+                                            <br>
+                                            клинику
+                                        </p>
+                                    </div>
+                                    <div>
+                                        <p>20 лет</p>
+                                        <p>средний стаж врачей</p>
+                                    </div>
+                                    <div>
+                                        <p>20+</p>
+                                        <p>направлений</p>
+                                    </div>
+                                </div>
+                                <a href="#" class="button">
+                                    О клинике
+                                    <img src="img/svgicons/btn-arrow.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="section blog">
+                    <div class="container">
+                        <header class="block-header flex">
+                            <h2>
+                                Блог
+                            </h2>
+                            <div class="swiper-btns">
+                                <button class="swiper-button-prev"></button>
+                                <button class="swiper-button-next"></button>
+                            </div>
+                        </header>
+                        <div class="swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="img/blog/1.png" alt="">
+                                    <h3>Сколько пить воды при камнях в почках?</h3>
+                                    <time datatime="2026-03-26">26 марта</time>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/blog/1.png" alt="">
+                                    <h3>Сколько пить воды при камнях в почках?</h3>
+                                    <time datatime="2026-03-26">26 марта</time>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/blog/1.png" alt="">
+                                    <h3>Сколько пить воды при камнях в почках?</h3>
+                                    <time datatime="2026-03-26">26 марта</time>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/blog/1.png" alt="">
+                                    <h3>Сколько пить воды при камнях в почках?</h3>
+                                    <time datatime="2026-03-26">26 марта</time>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/blog/1.png" alt="">
+                                    <h3>Сколько пить воды при камнях в почках?</h3>
+                                    <time datatime="2026-03-26">26 марта</time>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="button">
+                            Все статьи
+                            <img src="img/svgicons/btn-arrow.svg" alt="">
+                        </a>
+                    </div>
+                </section>
+                <section class="section help-form">
+                    <div class="container">
+                        <div class="help-form__row">
+                            <div class="help-form__form">
+                                <header class="block-header">
+                                    <h2>Мы готовы вам помочь</h2>
+                                    <p>Оставьте свой телефон. Мы вам перезвоним и проконсультируем</p>
+                                </header>
+                                <form action="#">
+                                    <input type="text" name="name" placeholder="Ваше имя">
+                                    <input type="tel" name="phone" placeholder="Телефон">
+                                    <textarea name="comment" placeholder="Комментарий"></textarea>
+                                    <button class="button" type="submit">Отправить</button>
+                                </form>
+                            </div>
+                            <img src="img/help-form/bg.png" alt="">
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <footer class="footer">
+    <div class="container">
+        <nav class="footer__top">
+            <a href="#" class="footer__logo">
+                <img src="img/svgicons/logo.svg" alt="">
+            </a>
+            <div class="links">
+                <a href="#">
+                    <img src="img/svgicons/whatsapp.svg" alt="">
+                </a>
+                <a href="#">
+                    <img src="img/svgicons/tg.svg" alt="">
+                </a>
+                <a href="#">
+                    <img src="img/svgicons/max.svg" alt="">
+                </a>
+            </div>
+            <div class="links blue">
+                <a href="tel:+7 (812) 765 65 08">
+                    <img src="img/svgicons/phone.svg" alt="">
+                    <p>+7 (812) 765 65 08</p>
+                </a>
+                <a href="#">
+                    <img src="img/svgicons/geo.svg" alt="">
+                </a>
+                <a href="#">
+                    <img src="img/svgicons/search.svg" alt="">
+                </a>
+            </div>
+        </nav>
+        <nav class="footer__links">
+            <div class="footer__item">
+                <a href="#">Отделения</a>
+                <a href="#">Диагностика</a>
+                <a href="#">Программы</a>
+                <a href="#">Врачи</a>
+                <a href="#">Корпоративным клиентам</a>
+                <a href="#">Вызов врача на дом</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="footer__item">
+                <a href="#">Акции</a>
+                <a href="#">Отзывы</a>
+                <a href="#">Программа лояльности</a>
+                <a href="#">Оплата онлайн</a>
+                <a href="#">Депозит</a>
+                <a href="#">Первый визит</a>
+                <a href="#">Налоговый вычет</a>
+            </div>
+            <div class="footer__item">
+                <a href="#">О клинике</a>
+                <a href="#">Новости</a>
+                <a href="#">Фото/видео</a>
+                <a href="#">СМИ</a>
+                <a href="#">Вакансии</a>
+                <a href="#">Лицензии</a>
+                <a href="#">ДМС</a>
+            </div>
+            <div class="footer__item">
+                <p>
+                    Медицинские услуги для взрослых и детей в Приморском районе, г. Санкт-Петербурга.
+                    <br>
+                    <br>
+                    Информация представленная на сайте носит исключительно информационный характер. Размещенная на сайте информация не является публичной офертой, подлежит изменению юр. лицом в одностороннем порядке.
+                </p>
+            </div>
+        </nav>
+        <div class="footer__copy">
+            <p>© 2017-2019 Многопрофильная клиника «Питер Клиника»</p>
+            <a href="mailto:piterclinica_recep@mail.ru">piterclinica_recep@mail.ru</a>
+            <a href="#">Дизайн от Ильи Лазарева</a>
+        </div>
+    </div>
+</footer>
+
+        </div>
+    </body>
+</html>
